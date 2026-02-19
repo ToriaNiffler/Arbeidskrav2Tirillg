@@ -5,10 +5,10 @@ import './App.css'
 
 function App() {
   const StartListe = () => {
-    const [eple] = ["eple", 2]
-    const [melk] = ["melk", 4]
-
+    const items = ["eple", 2, "melk", 4]
   }
+
+  const addtolist = () => {
 
   return (
     <>
